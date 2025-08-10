@@ -1,8 +1,23 @@
 # Air Cargo Management API Documentation
 
-## Overview
+✈️ Air Cargo Management API
+Version: 1.0
+Base URL: https://your-project.supabase.co/functions/v1/api
+Maintainer: Andrew_KHZz
 
-This API provides comprehensive air cargo management functionality through Supabase Edge Functions. It includes booking management, AWB (Air Waybill) handling, cargo tracking, participant management, and user administration.
+🗂 Overview
+This API provides complete air cargo management via Supabase Edge Functions:
+
+📦 Booking management
+
+📄 AWB (Air Waybill) handling
+
+📍 Cargo tracking
+
+👤 Participant management
+
+🛠 User administration
+
 
 ## Base URL
 
